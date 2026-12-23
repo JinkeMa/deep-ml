@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-23T06:22:43.908Z",
+  "items": {
+    "problem:1316": {
+      "kind": "problem",
+      "id": "1316",
+      "title": "Stream Compaction",
+      "difficulty": "hard",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1316",
+      "path": "problems/1316-stream-compaction",
+      "first_solved_at": "2026-12-23T06:22:38.513Z",
+      "last_pushed_at": "2026-12-23T06:22:38.513Z",
+      "language": "python",
+      "lines": 47
+    }
+  }
+}
